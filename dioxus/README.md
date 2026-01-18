@@ -49,7 +49,7 @@ dioxus/
 ### Pré-requisitos
 
 - [Rust](https://www.rust-lang.org/tools/install) instalado (versão 1.92 ou superior)
-- [Dioxus CLI](https://dioxuslabs.com/learn/0.6/CLI/installation) instalado:
+- [Dioxus CLI](https://dioxuslabs.com/learn/0.7/getting_started) instalado:
   ```bash
   cargo install dioxus-cli
   ```
@@ -137,14 +137,16 @@ dx bundle --package web --release
 
 Depois de gerar o binario:
 
+```
 dioxus/target/dx/web/release/web/
 ├──web
 ├──.manifest.json
-├──public/
+└──public/
+```
 
 Para executar:
 ```bash
-  IP=0.0.0.0 PORT=8080 ./web
+IP=0.0.0.0 PORT=8080 ./web
 ```
 
 Os arquivos estarão em `target/dx/web/release/web/public/`

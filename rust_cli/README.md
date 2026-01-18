@@ -35,7 +35,7 @@ Para compilar uma versão otimizada:
 cargo build --release
 ```
 
-O executável estará disponível em `target/release/volume-vaso` (ou `volume-vaso.exe` no Windows).
+O executável estará disponível em `target/release/volume-vaso-planta` (ou `volume-vaso-planta.exe` no Windows).
 
 ## 💡 Como Usar
 

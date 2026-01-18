@@ -129,8 +129,8 @@ Todas as implementações utilizam as mesmas fórmulas geométricas:
 
 ```bash
 # Clone o repositório
-git clone <repo-url>
-cd volume-vaso
+git clone https://github.com/Aysion/volume-vaso-planta.git
+cd volume-vaso-planta
 
 # Opção 1: CLI em Rust
 cd rust_cli
@@ -151,7 +151,7 @@ Cada implementação tem seu próprio README com instruções detalhadas:
 ## 📁 Estrutura do Projeto
 
 ```
-volume-vaso/
+volume-vaso-planta/
 ├── README.md              # Este arquivo
 ├── rust_cli/              # Implementação CLI em Rust
 │   ├── src/main.rs
